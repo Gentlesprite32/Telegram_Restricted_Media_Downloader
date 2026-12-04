@@ -31,7 +31,7 @@ jobs:
         with:
           context: .
           push: true
-          platforms: linux/amd64,linux/arm64,linux/arm/v7,linux/arm/v6,linux/386,linux/ppc64le
+          platforms: linux/amd64
           build-args: |
             TRMD_COMMIT_HASH=${{ env.COMMIT_HASH }}
             TRMD_BUILD_TIME=${{ env.BUILD_TIME }}

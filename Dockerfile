@@ -39,7 +39,7 @@ ENV TRMD_COMMIT_HASH=$TRMD_COMMIT_HASH \
 
 # 镜像元数据遵循OCI标准,便于外部工具溯源。
 LABEL org.opencontainers.image.title=Telegram_Restricted_Media_Downloader \
-      org.opencontainers.image.source=https://github.com/Gentlesprite/Telegram_Restricted_Media_Downloader \
+      org.opencontainers.image.source=https://github.com/Gentlesprite32/Telegram_Restricted_Media_Downloader \
       org.opencontainers.image.revision=$TRMD_COMMIT_HASH \
       org.opencontainers.image.created=$TRMD_BUILD_TIME
 
