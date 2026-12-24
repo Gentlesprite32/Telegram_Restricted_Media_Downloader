@@ -32,12 +32,11 @@ jobs:
         echo "TAG_NAME=$TAG_NAME" >> $GITHUB_ENV
         echo "CLEAN_VERSION=$CLEAN_VERSION" >> $GITHUB_ENV
 
-    - name: Build
+    - name: Create dummy binary
       shell: bash
-      env:
-        PYTHONIOENCODING: UTF-8
-      run:
-        python build.py --disable-cache=all --remove-output
+      run: |
+        mkdir -p "output"
+        echo "dummy TRMD.exe for package test" > "output/TRMD.exe"
 
     - name: Prepare release files
       shell: bash
